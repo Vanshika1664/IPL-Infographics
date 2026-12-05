@@ -237,12 +237,9 @@ Some possible improvements for this project include:
 
 ## 👩‍💻 Author
 
-**Vanshika**
+**Made by Vanshika Tomar as part of a Data Visualizaton internship project.**
 
 
 
 ---
 
-⭐ If you find this project interesting, feel free to explore the repository!
-
-**Thank you for visiting!**
